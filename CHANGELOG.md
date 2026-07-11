@@ -1,5 +1,29 @@
 # Changelog
 
+## [0.3.0](https://github.com/extra-org/extra/compare/agent-engine-v0.2.2...agent-engine-v0.3.0) (2026-07-11)
+
+
+### Features
+
+* add support in gemini client ([1592c92](https://github.com/extra-org/extra/commit/1592c92abd5b18368b4a8f95fef3728729be5a60))
+* add support in openai client ([66a3f90](https://github.com/extra-org/extra/commit/66a3f906aec8da86c1cb9245e1c097706f06bca0))
+
+
+### Bug Fixes
+
+* navbar.primary.href needs a leading slash ([e5c019b](https://github.com/extra-org/extra/commit/e5c019b533da220540bc6689b5675695c4bd5d2a))
+* use current Mintlify docs.json schema for navbar/footer GitHub link ([93a0c10](https://github.com/extra-org/extra/commit/93a0c106aef6a98895bc92c0367220b6b6f2e397))
+* validate agent temperature configuration ([6f5ec15](https://github.com/extra-org/extra/commit/6f5ec15dacbde317a4cc087375833c59263842f2))
+* validate agent temperature configuration ([4fd6618](https://github.com/extra-org/extra/commit/4fd66186b6ccbb4b92206d0a6ae895e80f4c6b06))
+
+
+### Documentation
+
+* add agent prompts to README example ([781d2bc](https://github.com/extra-org/extra/commit/781d2bcebc832399b8e0acf92efb45fd72a0ad1b))
+* add mkdir command for prompt subdirectories in tutorial Step 9 ([02df686](https://github.com/extra-org/extra/commit/02df6869aaed922d5dfc24c0117ee105021359b7))
+* claude code setup skill ([8921568](https://github.com/extra-org/extra/commit/8921568c32b110bd061ddceaccf443e1350ac34b))
+* update repo and image references to extra-org ([d0be7d1](https://github.com/extra-org/extra/commit/d0be7d1f87400569cc8c6f98aa889dcb597d1005))
+
 ## [0.2.2](https://github.com/extra-org/extra/compare/agent-engine-v0.2.1...agent-engine-v0.2.2) (2026-07-10)
 
 
